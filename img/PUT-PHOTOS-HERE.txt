@@ -1,0 +1,2 @@
+Put the card photos here as .jpg files.
+See README.md for the file names.
